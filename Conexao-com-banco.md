@@ -6,7 +6,7 @@ O PHP é uma linguagem de programação utilizada no backend, ela é frequenteme
 **```O que são MySQLi e PDO?```**
 ## 1️⃣  MySQLi
 O MySQLi é uma extensão PHP que fornece uma interface orientada a objetos para acessar um banco de dados *MySQL*. O MySQLi suporta **consultas preparadas**, que são uma maneira segura de executar consultas SQL que contêm dados fornecidos pelo usuário. Ele também suporta transações, que permitem agrupar várias operações de banco de dados em uma única operação atômica 1.
- ### QUE PORRA SÃO CONSULTAS PREPARADAS ????😭😭😭😭😭😭
+ ### O QUE SÃO CONSULTAS PREPARADAS ????😭😭😭😭😭😭
  As consultas preparadas servem para evitar e entrada de dados maliciosos por parte do usuário, com as consultas preparadas conseguimos diferenciar o que de fato é uma *query sql* do que de fato é o *dado inserido pelo usuario*.
     Sendo assim, se o usuario tentar algo malicioso como ```OR userID =1```  a nossa query SQL nao iria confundir isso com um código SQL pois ela foi preparada antes.
     
